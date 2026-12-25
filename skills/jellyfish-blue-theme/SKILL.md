@@ -1,11 +1,11 @@
 ---
-name: jellyfish-theme
-description: Helps install, apply, check and remove the Antigravity Jellyfish theme, and find out why it does not show up or does not animate in Google Antigravity.
+name: jellyfish-blue-theme
+description: Helps install, apply, check and remove the Antigravity Jellyfish Blue theme, and find out why it does not show up or does not animate in Google Antigravity.
 ---
 
-# Antigravity Jellyfish
+# Antigravity Jellyfish Blue
 
-Use this skill when the user asks for help with the Jellyfish theme:
+Use this skill when the user asks for help with the Jellyfish Blue theme:
 installing it, applying it, switching back or troubleshooting it.
 
 ## What the theme is
@@ -17,10 +17,10 @@ requests.
 
 ## Quick checks
 
-- The plugin folder is named exactly `antigravity-jellyfish` and is in the
+- The plugin folder is named exactly `antigravity-jellyfish-blue` and is in the
   global plugins folder: `%USERPROFILE%\.gemini\config\plugins\` on Windows,
   `~/.gemini/config/plugins/` on macOS and Linux.
-- It contains `plugin.json`, `themes/antigravity-jellyfish.json` and, in
+- It contains `plugin.json`, `themes/antigravity-jellyfish-blue.json` and, in
   `assets/`, `home-jellyfish.svg`, `chat-jellyfish.svg` and `logo.svg`.
 - The plugin is enabled in **Plugins > Installed**.
 - The theme is selected in **Settings > Appearance > Preset**. Open a new

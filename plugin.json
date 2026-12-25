@@ -1,18 +1,20 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
-  "name": "antigravity-jellyfish",
-  "displayName": "Jellyfish",
+  "name": "antigravity-jellyfish-blue",
+  "displayName": "Jellyfish Blue",
   "version": "1.0.0",
   "description": "Dark deep-sea theme with glowing jellyfish that pulse and trail their tentacles under moving shafts of light, with matching syntax colors.",
   "author": {
     "name": "Dellanio",
     "url": "https://github.com/dellanio"
   },
+  "homepage": "https://github.com/dellanio/antigravity-jellyfish-blue",
+  "repository": "https://github.com/dellanio/antigravity-jellyfish-blue",
   "license": "MIT",
   "keywords": ["theme", "dark-theme", "ocean", "jellyfish", "animated", "wallpaper"],
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "How do I apply the Jellyfish theme and preview its wallpapers?",
+    "How do I apply the Jellyfish Blue theme and preview its wallpapers?",
     "How do I revert back to the Default theme in Antigravity?"
   ]
 }
